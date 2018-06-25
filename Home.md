@@ -28,5 +28,5 @@ Using the Jacobian matrix we can easily get the torque on each joints.
 Motors have the following caracteristic
 - reduction 1:522
 - no load speed 7rpm
-- hall encoder with 11ppr
+- hall encoder with 11ppr in quadrature
 - 50kg.cm
