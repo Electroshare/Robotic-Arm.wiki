@@ -20,8 +20,8 @@ Using the Jacobian matrix we can easily get the torque on each joints.
 
 ### Motor detail
 
-![alt text](https://github.com/Electroshare/Robotic-Arm/Ressources & datasheet/pictures/motor_size.jpg)
-
+![motor_wiring](https://user-images.githubusercontent.com/40203144/41869619-dc4070e2-78b9-11e8-855a-86033148eb5c.jpg)
+![motor_size](https://user-images.githubusercontent.com/40203144/41869624-de038626-78b9-11e8-8732-e7b7ff666ae3.jpg)
 
 
 Motors have the following caracteristic
