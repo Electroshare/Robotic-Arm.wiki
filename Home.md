@@ -8,9 +8,12 @@ Here I will explain some basics of robotics in order to modelize the robot and f
 ## Forward kinematic
 
 Denavit Hartenberg
+
 This method is based on a matrix approch (rotationnal and translation matrix) to get the position of the end effector knowing the angle and linear displacement.
 
 The most important thing to me is to set correctly the reference frame and the joint. Once this is done it's really easy to find the Denavit Hartenberg parameters.
+
+Here some explanations : https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters
 
 ![p1140345](https://user-images.githubusercontent.com/40203144/41869629-e028bb38-78b9-11e8-83d9-6c08ba48483c.JPG)
 ![p1140346](https://user-images.githubusercontent.com/40203144/41869630-e1744606-78b9-11e8-8530-d14dffc43bb8.JPG)
