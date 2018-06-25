@@ -20,6 +20,10 @@ Using the Jacobian matrix we can easily get the torque on each joints.
 
 ### Motor detail
 
+![alt text](https://github.com/Electroshare/Robotic-Arm.git/Robotic-Arm/Ressources & datasheet/pictures/motor_size.jpg)
+
+
+
 Motors have the following caracteristic
 - reduction 1:522
 - no load speed 7rpm
