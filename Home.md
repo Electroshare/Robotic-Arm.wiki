@@ -33,3 +33,4 @@ Motors have the following caracteristic
 - no load speed 7rpm
 - hall encoder with 11ppr in quadrature
 - 50kg.cm
+- Commercial link https://fr.aliexpress.com/item/Nouvelle-Arriv-e-DC-12-V-7-RPM-50Kg-cm-Auto-Verrouillage-Vis-Sans-Fin-Moteur/32879825798.html?spm=a2g0s.9042311.0.0.255c6c375lh9qh
